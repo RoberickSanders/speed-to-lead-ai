@@ -174,7 +174,7 @@ a{color:#8a5a33}.foot{text-align:center;color:#8f867e;font-size:12px;margin:24px
 
 const page = (title, inner) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><style>${CSS}</style></head>
 <body><div class="demo">DEMO · FICTIONAL BUSINESS · NO MESSAGES ARE ACTUALLY SENT</div><div class="wrap">${inner}
-<div class="foot">Speed-to-lead demo on Cloudflare Workers + Workers AI + D1 · <a href="/">Form</a> · <a href="/dashboard">Dashboard</a></div></div></body></html>`;
+<div class="foot">Speed-to-lead demo on Cloudflare Workers + Workers AI + D1 · <a href="/">Form</a> · <a href="/dashboard">Dashboard</a><br>Built by Roberick Sanders</div></div></body></html>`;
 
 const HOME = page("Example Med Spa · Speed-to-lead demo", `
 <h1>Example Med Spa</h1><p class="sub">Tell us what you're looking for. You'll see the reply our system would text you, and how fast it was ready.</p>
