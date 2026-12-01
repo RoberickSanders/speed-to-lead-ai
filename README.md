@@ -4,6 +4,10 @@
 
 Built as a working demo for a fictional med spa ("Example Med Spa"). Nothing is ever texted or emailed.
 
+![Demo: a sample web-form lead is scored, routed, and answered in under a second](docs/demo.gif)
+
+Local dry-run of the Worker form using the sample Jane Doe lead. Measured Worker test replies were 474–891 ms.
+
 ## How it works
 
 Two paths share one rule: one classification call reads the message, then ordinary code picks the next step. Nothing is texted or emailed.
